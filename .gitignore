@@ -1,0 +1,4 @@
+*.zip
+*.patch
+.zig-cache/
+zig-out/
